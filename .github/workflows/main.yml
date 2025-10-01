@@ -1,0 +1,16 @@
+name: Schedule job
+
+on:  
+  schedule:
+    - cron: "0 0 * * *"
+
+
+jobs:
+  run-script:
+   runs-on: ubuntu-latest
+
+   steps:
+     - name: Print Message
+       run: "Scheduled a task in workflow"
+  
+      
